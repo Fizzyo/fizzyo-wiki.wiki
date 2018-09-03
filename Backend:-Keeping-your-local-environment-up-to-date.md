@@ -1,6 +1,6 @@
 ## Keeping code base in sync
 
-It is important to keep your local development environment up-to-date with `Fizzyo-backend`, namely the `dev` branch. To sync your local `dev` you can do the following:
+It is important to keep your local development environment up-to-date with online `Fizzyo-backend` repository, namely the `dev` branch. To sync your local `dev` you can do the following:
 
 ```bash
 $ git checkout dev     # Switch to local `dev` branch
