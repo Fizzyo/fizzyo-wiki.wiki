@@ -1,0 +1,1 @@
+If any of the documentation you see on this page is inaccurate, please [create an issue](https://github.com/Fizzyo/fizzyo-wiki/issues) or report it to Tim Kuzhagaliyev at `tim.kuzhagaliyev.15 (at) ucl.ac.uk`.
