@@ -1,4 +1,4 @@
-### Fizzyo Wiki
+### General
 * [Home](https://github.com/Fizzyo/fizzyo-wiki/wiki)
 
 ### Backend
