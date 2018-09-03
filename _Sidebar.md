@@ -6,6 +6,7 @@
     * [Introduction](https://github.com/Fizzyo/fizzyo-wiki/wiki/Backend:-Introduction)
 * Tutorials:
     * [Setting up a local development environment](https://github.com/Fizzyo/fizzyo-wiki/wiki/Backend:-Setting-up-a-local-development-environment)
+    * [Create a local PostgreSQL database](https://github.com/Fizzyo/fizzyo-wiki/wiki/Backend:-Create-a-local-PostgreSQL-database)
 * Notes:
     * [JavaScript and ES6](https://github.com/Fizzyo/fizzyo-wiki/wiki/Backend:-JavaScript-and-ES6)
     * [PostgreSQL](https://github.com/Fizzyo/fizzyo-wiki/wiki/Backend:-PostgreSQL)
