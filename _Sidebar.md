@@ -1,10 +1,11 @@
 ## Fizzyo Wiki
 * [Home](https://github.com/Fizzyo/fizzyo-wiki/wiki)
 ---
-* Backend meta:
+### Backend
+* Meta:
     * [Introduction](https://github.com/Fizzyo/fizzyo-wiki/wiki/Backend:-Introduction)
-* Backend tutorials:
+* Tutorials:
     * [Setting up a local development environment](https://github.com/Fizzyo/fizzyo-wiki/wiki/Backend:-Setting-up-a-local-development-environment)
-* Backend notes:
+* Notes:
     * [JavaScript and ES6](https://github.com/Fizzyo/fizzyo-wiki/wiki/Backend:-JavaScript-and-ES6)
     * [PostgreSQL](https://github.com/Fizzyo/fizzyo-wiki/wiki/Backend:-PostgreSQL)
