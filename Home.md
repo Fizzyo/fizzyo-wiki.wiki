@@ -1,4 +1,4 @@
-## Welcome to Fizzyo Developer Wiki!
+### Welcome to Fizzyo Developer Wiki!
 
 The wiki contains information about various parts of the Fizzyo system - all developers contributing to the Fizzyo codebase are expected to read (at least) the parts that are directly related to their project.
 
