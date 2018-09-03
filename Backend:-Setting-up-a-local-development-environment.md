@@ -9,7 +9,7 @@ Since Fizzyo backend is a complex system, there are multiple non-trivial steps y
 * ❌ You have to wait for your code to be deployed every time you make a change. This means that even if you change a single letter in your code, you need to spent at least a minute to see your change in action. This is because you'll need to open the VSTS web portal to trigger a new deploy, and then wait 40 or more seconds for VSTS to build the source code, upload it to the server and wait for apps to be restarted.
 * ❌ You never know if your data will be there tomorrow. Imagine you're testing a new feature and you added some dummy data to the staging database, just to play around with the implementation. Since safety of the staging database is not guaranteed, someone can delete all of your data or drop the whole database entirely.
 * ❌ Your work can clash with the work done by someone else. If you're both trying to deploy a new feature to the staging environment at the same time and there's a bug in your code, trying to figure out whose code was the culprit becomes a nightmare.
-* ❌ You develop bad Git commit habits. Since the only way to deploy code to the staging environment is by creating a new commit, many developers make one-line commits with titles like `Tweak code` or `Trigger deploy`. This is a bad practice since it makes it very hard to pinpoint which commit changed what.
+* ❌ You develop bad Git commit habits. Since the only way to deploy code to the staging environment is by creating a new commit, many developers make one-line commits with rubbish titles like `Tweak code` or `Trigger deploy`. This is a bad practice since it makes it hard to figure out which commit changed what.
 
 **What you gain if you setup a local development environment:**
 
@@ -17,3 +17,13 @@ Since Fizzyo backend is a complex system, there are multiple non-trivial steps y
 * ✅ Your local database is safe. Since your local database is hosted on your machine, you're the only one who can make changes to it, meaning you will never lose development data because someone else dropped the database.
 * ✅ You are less likely interrupt someone else's work. Oftentimes the staging environment is used for demos and presentation to end users. You don't want to ruin someone's presentation by pushing broken code online because you couldn't test it locally.
 * ✅ The Git commit log for `Fizzyo-backend` stays nice and clean. Since you can debug everything locally, you don't have to create any new commits until you're confident that the new feature works as expected. Once you're done, you can push the feature as a single commit (with [a descriptive commit message](https://chris.beams.io/posts/git-commit/)).
+
+## 1. Installing Node.js
+
+## 2. Fetching and building the source code
+
+## 3. Setting up a local PostgreSQL database
+
+## 4. Running the web API and a data validator instance
+
+## 5. Contributing to the source code
