@@ -51,7 +51,7 @@ createRectangle(corner, width, height) {
 }
 ```
 
-A smart IDE will figure the variable types based on the docblock, and warn me if I've accidentally passed in a string or a boolean instead of a number.
+A smart IDE will figure the variable types based on the docblock, and warn me if I've accidentally passed in a string or a boolean instead of a number. Moreover, additional information in the docblock can help other developers figure out how your method must be called.
 
 You are encouraged to add docblocks to all of the methods that you define.
 
