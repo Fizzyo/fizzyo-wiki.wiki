@@ -18,7 +18,24 @@ Since Fizzyo backend is a complex system, there are multiple non-trivial steps y
 * ✅ You are less likely interrupt someone else's work. Oftentimes the staging environment is used for demos and presentation to end users. You don't want to ruin someone's presentation by pushing broken code online because you couldn't test it locally.
 * ✅ The Git commit log for `Fizzyo-backend` stays nice and clean. Since you can debug everything locally, you don't have to create any new commits until you're confident that the new feature works as expected. Once you're done, you can push the feature as a single commit (with [a descriptive commit message](https://chris.beams.io/posts/git-commit/)).
 
+# Fizzyo backend deployment instructions
+
+Instructions below should only be used to setup your own local development environment, do not use them for production/staging environments.
+
 ## 1. Installing Node.js
+
+Install [Node.js v8.11.x](https://nodejs.org/en/). Node installation includes a package manager called [npm](https://www.npmjs.com/). Confirm you have the right versions by running the following commands:
+
+```bash
+$ node -v                                   
+v8.11.4
+$ npm -v
+5.6.0
+```
+
+Make sure your Node version is `v8.11.x`. You might have to update npm using `npm install -g npm`, any 5.0+ version should work fine.
+
+You could potentially use an older/newer version of Node to run the Fizzyo backend, but it's not recommended.
 
 ## 2. Fetching and building the source code
 
@@ -26,4 +43,6 @@ Since Fizzyo backend is a complex system, there are multiple non-trivial steps y
 
 ## 4. Running the web API and a data validator instance
 
-## 5. Contributing to the source code
+## 5. Keeping your local backend instance up-to-date with online repository
+
+## 6. Contributing to the source code
