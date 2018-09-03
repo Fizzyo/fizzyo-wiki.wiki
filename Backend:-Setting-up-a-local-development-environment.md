@@ -63,8 +63,12 @@ $ git clone https://uclix.visualstudio.com/DefaultCollection/Fizzyo/_git/Fizzyo-
 
 ## 3. Setting up a local PostgreSQL database
 
+See instructions on [this page](https://github.com/Fizzyo/fizzyo-wiki/wiki/Backend:-Create-a-local-PostgreSQL-database).
+
 ## 4. Running the web API and a data validator instance
 
-## 5. Keeping your local backend instance up-to-date with online repository
+## 5. Checking that everything works
 
-## 6. Contributing to the source code
+## 6. Keeping your local backend instance up-to-date with online repository
+
+## 7. Contributing to the source code
