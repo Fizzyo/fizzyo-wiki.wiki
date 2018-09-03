@@ -1,6 +1,6 @@
 ## What does "backend" stand for?
 
-In the Fizzyo system, **backend** is an umbrella term that refers to everything that runs on the Fizzyo server, or, generally, on Azure. **Fizzyo server** is our own Ubuntu 16.04 server deployed as an Azure Linux Virtual Machine.
+In the Fizzyo system, **backend** is an umbrella term that refers to everything that runs on the Fizzyo server, or, generally, on Azure. **Fizzyo server** is our own Ubuntu 16.04 server deployed as an [Azure Linux VM](https://docs.microsoft.com/en-us/azure/virtual-machines/linux/overview).
 
 At the moment, there are 3 major components:
 
@@ -11,3 +11,11 @@ At the moment, there are 3 major components:
 Check relevant pages in the sidebar for a detailed description of each component.
 
 ## Production vs. staging instances
+
+When developing a new feature, there is often a need to test something in a "toy" environment before letting real users access it. For this purpose, each of the components of Fizzyo backend exists as 2 separate instances: one in a **staging environment** and one in a **production environment**.
+
+**Staging environment** is only used for development purposes, which means there's no risk of breaking any mission-critical services or accidentally deleting sensitive patient data. It is also available online (for example via [`https://api-staging.fizzyo-ucl.co.uk`](https://api-staging.fizzyo-ucl.co.uk/)), which makes it useful when you want to showcase a new feature to medical staff or other developers. Once a feature is proven to work correctly in a staging environment, it can be promoted to the **production environment**.
+
+**Production environment** is used by real users, such as medical staff or Fizzyo patients. Due to this, any code that ends up in the production environment must first pass all of the tests. Otherwise, there's a risk of crashing critical services or corrupting sensitive data. Ideally, you should ask someone from the Fizzyo core development team to review your code before pushing it to production.
+
+**Note:** Even though both staging and production backend instances are available online via the Fizzyo server, it is still recommended that you test new features locally. This way, you can be sure that you're the only one who's making changes to the environment, which makes it much easier (and quicker) to debug. See [this page]() for instructions on how to setup a local environment.
