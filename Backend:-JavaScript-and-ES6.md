@@ -16,4 +16,4 @@ const greetings = (name) => {
 }
 ```
 
-As you can see, these code snippets look almost nothing alike, and that's because ES6 bring a lot of new features that make code much cleaner and more expressive. For general knowledge, I suggest you skim [this article](https://codeburst.io/es6-tutorial-for-beginners-5f3c4e7960be).
+As you can see, these code snippets look almost nothing alike, and that's because ES6 brings a lot of new features that make code much cleaner and more expressive. For general knowledge, I suggest you skim [this article](https://codeburst.io/es6-tutorial-for-beginners-5f3c4e7960be).
