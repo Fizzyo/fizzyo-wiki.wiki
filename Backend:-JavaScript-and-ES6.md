@@ -35,6 +35,24 @@ Keywords `async` and `await` were added in newer version of JavaScript (ES7+). S
 
 ## Docblocks
 
+Docblocks are documentation comments that appear above methods and variables. They give hints to your IDE about what the types of different variables are, as well as useful information for developers. For example
+```javascript
+/**
+ * Creates a rectangle from the coordinates of the top left corner and dimensions.
+ *
+ * @param {number} x - x-value of the top left corner.
+ * @param {number} y - y-value of the top left corner.
+ * @param {number} width
+ * @param {number} height
+ * @returns {Box}
+ */
+createRectangle(x, y, width, height) {
+    // ... code
+}
+```
+
+A smart IDE will figure the variable types based on the docblock, and warn me if I've accidentally passed in a string or a boolean instead of a number.
+
 ## Common mistakes
 
 Here are some of the most common mistakes I've seen while reviewing JavaScript code for `Fizzyo-backend`:
@@ -77,3 +95,4 @@ Here are some of the most common mistakes I've seen while reviewing JavaScript c
 ## Pro-tips:
 
 1. Use an IDE or an editor with good code completion and static code checking, such as [WebStorm](https://www.jetbrains.com/webstorm/) or [PhpStorm](https://www.jetbrains.com/phpstorm/). They will catch most of your mistakes and tell you how to fix them, drastically increasing your efficiency.
+2. Don't `function myFunc(...) {}` style definitions. With ES6, in 99.999% of the cases you can use an arrow function instead, i.e. `const myFunc = (...) => {}`.
