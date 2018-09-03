@@ -10,6 +10,12 @@ At the moment, there are 3 major components:
 
 Check relevant pages in the sidebar for a detailed description of each component.
 
+## Code and version control
+
+All of the backend code is contained in a repository called `Fizzyo-backend`, which is accessible via this link: https://uclix.visualstudio.com/Fizzyo/_git/Fizzyo-backend (you must have the correct permissions to access it). This repository contains all of the relevant SQL database schemas, web API and data validator source code.
+
+We make extensive use of Git, so it's crucial that you understand how Git works. Check out the Git section on [this page](https://foxypanda.me/useful-links/#git) to get started. 
+
 ## Production vs. staging instances
 
 When developing a new feature, there is often a need to test something in a "toy" environment before letting real users access it. For this purpose, each of the components of Fizzyo backend exists as 2 separate instances: one in a **staging environment** and one in a **production environment**.
