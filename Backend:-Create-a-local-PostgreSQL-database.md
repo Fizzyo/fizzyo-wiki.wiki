@@ -19,13 +19,17 @@
     CREATE DATABASE fizzyo_local_dev; 
     ```
 
-6. Go to your local `Fizzyo-backend` install (step 2 from [this guide](https://github.com/Fizzyo/fizzyo-wiki/wiki/Backend:-Setting-up-a-local-development-environment#2-fetching-and-building-the-source-code)). In your `config.json`, change two lines as shown below. I will assume your password is `123456`, change it to match whatever you set.
+6. Now we need to upload a schema to `fizzyo_local_dev` and populate it with some dummy data. This is the bare minimum required for the app to function correctly. To do that, you'll need to go to your `Fizzyo-backend` folder and execute the `db/schema.sql` and `db/dummy-data.sql` against the database, in that order.
+    * To run an `.sql` script against the database, you can either [use `psql` command line tool](https://www.carnaghan.com/knowledge-base/how-to-execute-sql-commands-from-a-file-in-postgresql/) or use a PostgreSQL database editor like [DataGrip](https://www.jetbrains.com/datagrip/).
+    * `fizzyo_local_test` is populated automatically, so we don't need to do anything about it.
+
+7. Go to your local `Fizzyo-backend` install (step 2 from [this guide](https://github.com/Fizzyo/fizzyo-wiki/wiki/Backend:-Setting-up-a-local-development-environment#2-fetching-and-building-the-source-code)). In your `config.json`, change two lines as shown below. I will assume your password is `123456`, change it to match whatever you set.
     ```json
     "devDbUrl": "postgres://fizzyo_db:123456@localhost:5432/fizzyo_local_dev", 
     "testDbUrl": "postgres://fizzyo_db:123456@localhost:5432/fizzyo_local_test", 
     ```
     * If you don't have a config.json, make a copy of config.example.json and renamed it into `config.json`. 
  
-7. Now, install all dependencies using `npm install` and run all tests using `npm run test-all`. 
+8. Now, install all dependencies using `npm install` and run all tests using `npm run test-all`. 
  
-8. If all tests passed for you, you have successfully setup a local database instance.
+9. If all tests passed for you, you have successfully setup a local database instance.
