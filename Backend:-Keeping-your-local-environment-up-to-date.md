@@ -22,3 +22,5 @@ Given other developers did not mess up, this should be as easy as switching to `
 $ cd Fizzyo-backend/
 $ npm run migrate-db dev
 ```
+
+This operation will do nothing if no new migrations are found, so you can run it preemptively whenever you pull in new code.
