@@ -39,6 +39,28 @@ You could potentially use an older/newer version of Node to run the Fizzyo backe
 
 ## 2. Fetching and building the source code
 
+First of all, you need to get access to Fizzyo VSTS. If you can access [the `Fizzyo-backend` repo page](https://uclix.visualstudio.com/Fizzyo/_git/Fizzyo-backend), you already have the required permissions. Otherwise, contact Yun Fu, Kunal Kapoor or Tim Kuzhagaliyev so they can add you to our VSTS portal.
+
+Then, choose a folder on your machine where you want to store the Fizzyo backend source code. Since there are multiple Fizzyo repositories, I suggest you create a folder called `fizzyo` and put all repositories inside it.
+
+### Option 2A: Using SSH keys (recommended)
+
+Follow [these instructions](https://docs.microsoft.com/en-gb/vsts/repos/git/use-ssh-keys-to-authenticate?view=vsts) to create an SSH key and add it to your account. Then clone the backend repository into the folder you chose:
+
+```bash
+$ cd fizzyo/
+$ git clone uclix@vs-ssh.visualstudio.com:v3/uclix/Fizzyo/Fizzyo-backend
+```
+
+### Options 2B: Using HTTPS
+
+This option is slightly more inconvenient since you'll have to type in your VSTS credentials every time you want to push something online. Either way, you can just clone the repository using HTTPS:
+
+```bash
+$ cd fizzyo/
+$ git clone https://uclix.visualstudio.com/DefaultCollection/Fizzyo/_git/Fizzyo-backend
+```
+
 ## 3. Setting up a local PostgreSQL database
 
 ## 4. Running the web API and a data validator instance
