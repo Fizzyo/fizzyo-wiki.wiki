@@ -9,3 +9,6 @@
 * Notes:
     * [JavaScript and ES6](https://github.com/Fizzyo/fizzyo-wiki/wiki/Backend:-JavaScript-and-ES6)
     * [PostgreSQL](https://github.com/Fizzyo/fizzyo-wiki/wiki/Backend:-PostgreSQL)
+
+### Frontend
+* Coming soon.
