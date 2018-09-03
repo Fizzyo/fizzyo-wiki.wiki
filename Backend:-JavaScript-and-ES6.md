@@ -1,4 +1,4 @@
-## "I know JavaScript."
+## Fizzyo backend uses the "new" JavaScript
 
 A lot of developers have previous experience writing JavaScript for browsers. `Fizzyo-backend` is completely different - it's running JavaScript as a backend platform, using [Node.js](https://nodejs.org/en/).
 
