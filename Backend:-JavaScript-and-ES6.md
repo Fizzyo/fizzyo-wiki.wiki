@@ -40,18 +40,20 @@ Docblocks are documentation comments that appear above methods and variables. Th
 /**
  * Creates a rectangle from the coordinates of the top left corner and dimensions.
  *
- * @param {number} x - x-value of the top left corner.
- * @param {number} y - y-value of the top left corner.
+ * @param {{x: number, y:number}} corner Top left corner coordinates.
  * @param {number} width
  * @param {number} height
  * @returns {Box}
  */
-createRectangle(x, y, width, height) {
+createRectangle(corner, width, height) {
+    const rightX = corner.x + width;
     // ... code
 }
 ```
 
 A smart IDE will figure the variable types based on the docblock, and warn me if I've accidentally passed in a string or a boolean instead of a number.
+
+You are encouraged to add docblocks to all of the methods that you define.
 
 ## Common mistakes
 
