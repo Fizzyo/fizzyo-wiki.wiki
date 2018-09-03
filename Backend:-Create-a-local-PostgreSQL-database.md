@@ -21,10 +21,10 @@
 
 6. Go to your local `Fizzyo-backend` install (step 2 from [this guide](https://github.com/Fizzyo/fizzyo-wiki/wiki/Backend:-Setting-up-a-local-development-environment#2-fetching-and-building-the-source-code)). In your `config.json`, change two lines as shown below. I will assume your password is `123456`, change it to match whatever you set. 
     * If you don't have a config.json, make a copy of config.example.json and renamed it into `config.json`. 
-```json
-"devDbUrl": "postgres://fizzyo_db:123456@localhost:5432/fizzyo_local_dev", 
-"testDbUrl": "postgres://fizzyo_db:123456@localhost:5432/fizzyo_local_test", 
-```
+    ```json
+    "devDbUrl": "postgres://fizzyo_db:123456@localhost:5432/fizzyo_local_dev", 
+    "testDbUrl": "postgres://fizzyo_db:123456@localhost:5432/fizzyo_local_test", 
+    ```
  
 7. Now, install all dependencies using `npm install` and run all tests using `npm run test-all`. 
  
