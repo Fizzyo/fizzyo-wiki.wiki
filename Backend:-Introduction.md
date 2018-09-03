@@ -14,7 +14,7 @@ Check relevant pages in the sidebar for a detailed description of each component
 
 All of the backend code is contained in a repository called `Fizzyo-backend`, which is accessible via this link: https://uclix.visualstudio.com/Fizzyo/_git/Fizzyo-backend (you must have the correct permissions to access it). This repository contains all of the relevant SQL database schemas, web API and data validator source code.
 
-We make extensive use of Git, so it's crucial that you understand how Git works. Check out the Git section on [this page](https://foxypanda.me/useful-links/#git) to get started. 
+We make extensive use of Git, so it's crucial that you understand how Git works. Check out the Git section on [this page](https://foxypanda.me/useful-links/#git) to get started. An important aspect of using Git is writing good commit messages - please read [this article](https://chris.beams.io/posts/git-commit/) to learn what makes a good commit message.
 
 ## Production vs. staging instances
 
