@@ -28,4 +28,4 @@
  
 7. Now, install all dependencies using `npm install` and run all tests using `npm run test-all`. 
  
-8. If all tests passed for you, you have successfully setup a local database instance and can stop reading.
+8. If all tests passed for you, you have successfully setup a local database instance.
