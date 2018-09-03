@@ -14,7 +14,7 @@
     * If you're on Linux, you might have to change the password twice: Once for the PostgreSQL user and once for the Unix user.
 
 5. Make sure you're logged in as `fizzyo_db` user, then create two databases – one for testing and the other for development. The respective SQL commands are: 
-    ```postgresql
+    ```sql
     CREATE DATABASE fizzyo_local_test; 
     CREATE DATABASE fizzyo_local_dev; 
     ```
