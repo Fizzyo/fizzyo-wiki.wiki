@@ -13,7 +13,7 @@ Since Fizzyo backend is a complex system, there are multiple non-trivial steps y
 
 **What you gain if you setup a local development environment:**
 
-* ✅ You can test your changes almost instantly. Since you're working locally, there is no need to push any code online. There's also no need to wait for *Visual Studio Team Services* to deploy your code to the Fizzyo server.
+* ✅ You can test your changes almost instantly. Since you're working locally, there is no need to push any code online. There's also no need to wait for VSTS to deploy your code to the Fizzyo server.
 * ✅ Your local database is safe. Since your local database is hosted on your machine, you're the only one who can make changes to it, meaning you will never lose development data because someone else dropped the database.
 * ✅ You are less likely interrupt someone else's work. Oftentimes the staging environment is used for demos and presentation to end users. You don't want to ruin someone's presentation by pushing broken code online because you couldn't test it locally.
 * ✅ The Git commit log for `Fizzyo-backend` stays nice and clean. Since you can debug everything locally, you don't have to create any new commits until you're confident that the new feature works as expected. Once you're done, you can push the feature as a single commit (with [a descriptive commit message](https://chris.beams.io/posts/git-commit/)).
