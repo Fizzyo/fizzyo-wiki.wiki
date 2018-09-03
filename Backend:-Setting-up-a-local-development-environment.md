@@ -65,10 +65,53 @@ $ git clone https://uclix.visualstudio.com/DefaultCollection/Fizzyo/_git/Fizzyo-
 
 See instructions on [this page](https://github.com/Fizzyo/fizzyo-wiki/wiki/Backend:-Create-a-local-PostgreSQL-database).
 
-## 4. Running the web API and a data validator instance
+## 4. Preparing `config.json`
 
-## 5. Checking that everything works
+In step 3, you should have created a copy of `config.example.json` (that comes with the source code) and renamed it into `config.json`. You should have also edited the `devDbUrl` and `testDbUrl` fields in the config. If you haven't done so, please go to step 3 and complete these actions.
 
-## 6. Keeping your local backend instance up-to-date with online repository
+Once you're done, change the following fields in your `config.json`:
+* Set `apiUrl` to `http://localhost:1234`.
+* Set `dbToUse` to `dev`.
+* Update `windowsLiveClientId` and `windowsLiveClientSecret` to contain Fizzyo's Windows Client ID and secret respectively. These values are confidential - contact Kunal Kapoor or Tim Kuzhagaliyev to get them.
 
-## 7. Contributing to the source code
+## 5. Running the web API and a data validator instance
+
+First we need to install all dependencies. Open terminal, go to the `Fizzyo-backend` folder and install npm packages:
+```bash
+$ cd Fizzyo-backend/
+$ npm install
+```
+This step shouldn't produce any errors. If it does, don't panic - it's probably one of the common npm usage mistakes. Googling the error message should help you find the solution. Next, we need rebuild documentation:
+```bash
+$ npm run apidoc
+```
+
+Finally, we can start the web API:
+```bash
+$ npm start              # on Linux
+$ npm run start-windows  # on Windows
+```
+
+If you're working extending the data validator, you might want to use commands below to start it too. Note that you will need to open a new terminal window if you want to have both the API and the validator running at the same time.
+```bash
+$ npm run start-validator          # on Linux
+$ npm run start-validator-windows  # on Windows
+```
+
+## 6. Checking that everything works as expected
+
+There are several things you can do to make sure everything works correctly. First, run unit tests:
+```bash
+$ npm run test
+```
+If some unit tests fail, there is probably something wrong with your npm dependencies. Try reinstalling them. Once you fixed all of your issues, we can try running database integration tests:
+```bash
+$ npm run test-db
+```
+If some tests fail now, there is probably something wrong with your DB setup. You should try to fix it. If all tests pass, then your setup is most likely functioning as expected.
+
+You can also do some manual testing. Open [`http://localhost:1234/`](http://localhost:1234/) in your browser and confirm that it loads successfully and shows you API endpoint documentation. Then, open [`http://localhost:1234/auth-example`](http://localhost:1234/auth-example) and try to register. To do that, you'll need a Microsoft account. On a fresh `Fizzyo-backend` install, you should be able to use the invitation code `first-invitation`.
+
+## 7. Keeping your local backend instance up-to-date with online repository
+
+## 8. Contributing to the source code
