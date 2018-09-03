@@ -111,7 +111,3 @@ $ npm run test-db
 If some tests fail now, there is probably something wrong with your DB setup. You should try to fix it. If all tests pass, then your setup is most likely functioning as expected.
 
 You can also do some manual testing. Open [`http://localhost:1234/`](http://localhost:1234/) in your browser and confirm that it loads successfully and shows you API endpoint documentation. Then, open [`http://localhost:1234/auth-example`](http://localhost:1234/auth-example) and try to register. To do that, you'll need a Microsoft account. On a fresh `Fizzyo-backend` install, you should be able to use the invitation code `first-invitation`.
-
-## 7. Keeping your local backend instance up-to-date with online repository
-
-## 8. Contributing to the source code
