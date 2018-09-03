@@ -97,4 +97,4 @@ Here are some of the most common mistakes I've seen while reviewing JavaScript c
 ## Pro-tips:
 
 1. Use an IDE or an editor with good code completion and static code checking, such as [WebStorm](https://www.jetbrains.com/webstorm/) or [PhpStorm](https://www.jetbrains.com/phpstorm/). They will catch most of your mistakes and tell you how to fix them, drastically increasing your efficiency.
-2. Don't `function myFunc(...) {}` style definitions. With ES6, in 99.999% of the cases you can use an arrow function instead, i.e. `const myFunc = (...) => {}`.
+2. Don't use `function myFunc(...) {}` style definitions. With ES6, in 99.999% of the cases you can use an arrow function instead, i.e. `const myFunc = (...) => {}`.
